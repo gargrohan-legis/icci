@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Legistify AI - Page 1</title>
+  <style>
+    :root {
+      --navy: #081D34;
+      --navy-soft: #0F2A48;
+      --blue: #2563EB;
+      --blue-light: #DBEAFE;
+      --blue-deep: #1E40AF;
+      --accent: #06B6D4;
+      --ink: #1F2937;
+      --ink-soft: #4B5563;
+      --muted: #6B7280;
+      --line: #E5E7EB;
+      --bg: #F8FAFC;
+      --card: #FFFFFF;
+      --green: #10B981;
+      --amber: #F59E0B;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    @page {
+      size: A4;
+      margin: 0;
+    }
+
+    @media print {
+      body { margin: 0; padding: 0; }
+      html { margin: 0; padding: 0; }
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+      line-height: 1.5;
+      font-size: 14px;
+      margin: 0;
+      padding: 0;
+    }
+
+    .page {
+      width: 210mm;
+      height: 297mm;
+      margin: 0;
+      padding: 12mm;
+      background: var(--card);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-soft) 60%, #14365C 100%);
+      color: #fff;
+      border-radius: 16px;
+      padding: 36px 40px;
+      position: relative;
+      overflow: hidden;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      top: -80px;
+      right: -80px;
+      width: 350px;
+      height: 350px;
+      background: radial-gradient(circle, rgba(37, 99, 235, 0.3), transparent 70%);
+      border-radius: 50%;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      bottom: -60px;
+      left: 35%;
+      width: 280px;
+      height: 280px;
+      background: radial-gradient(circle, rgba(6, 182, 212, 0.18), transparent 70%);
+      border-radius: 50%;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+    }
+
+    .brand-tag {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      color: #BFDBFE;
+      padding: 6px 16px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      font-size: 36px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      margin-bottom: 20px;
+      max-width: 100%;
+    }
+
+    .hero h1 .accent {
+      color: #60A5FA;
+    }
+
+    .hero-opening p {
+      font-size: 14px;
+      color: #CBD5E1;
+      line-height: 1.7;
+      margin-bottom: 12px;
+    }
+
+    .hero-opening p strong {
+      color: #fff;
+      font-weight: 600;
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      margin-top: 28px;
+    }
+
+    .stat {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(10px);
+      padding: 16px 14px;
+      border-radius: 12px;
+      text-align: center;
+    }
+
+    .stat .num {
+      font-size: 26px;
+      font-weight: 700;
+      color: #60A5FA;
+      line-height: 1;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+    }
+
+    .stat .label {
+      font-size: 12px;
+      color: #94A3B8;
+      line-height: 1.4;
+      font-weight: 500;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <div class="hero">
+      <div class="hero-content">
+        <div class="brand-tag">LEGISTIFY · AI CAPABILITIES · ICICI PRUDENTIAL AMC</div>
+
+        <h1>Every hour your team spends reading contracts manually is an hour <span class="accent">Legistify AI could give back.</span></h1>
+
+        <div class="hero-opening">
+          <p>ICICI Prudential operates one of India's largest AMC contract portfolios. The volume of distributor relationships, the pace of regulatory change, and the complexity of multi-party agreements place a significant burden on legal and business teams, most of which is still managed manually.</p>
+
+          <p>Legistify AI changes the throughput of that work. <strong>Not by replacing review and judgement,</strong> but by eliminating the time spent on extraction, drafting, compliance mapping, and obligation tracking: tasks that are repetitive, time-sensitive, and high-stakes.</p>
+
+          <p><strong>The platform is already live. The contracts are already there. This is what becomes possible.</strong></p>
+        </div>
+      </div>
+
+      <div class="stats">
+        <div class="stat">
+          <div class="num">4,800+</div>
+          <div class="label">Contracts on platform</div>
+        </div>
+        <div class="stat">
+          <div class="num">1,800+</div>
+          <div class="label">Distributor agreements</div>
+        </div>
+        <div class="stat">
+          <div class="num">40+</div>
+          <div class="label">Contract types managed</div>
+        </div>
+        <div class="stat">
+          <div class="num">95%</div>
+          <div class="label">Legacy contracts with no metadata</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
